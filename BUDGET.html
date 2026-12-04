@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Budget - Glow & Glamour Beauty Parlor System</title>
+    <link rel="stylesheet" href="style (2).css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="top-branding">
+            <img src="image/logo.jpg" alt="Glow & Glamour logo" class="logo">
+            <h1>Glow & Glamour</h1>
+            <p>Beauty Parlor Management System</p>
+        </div>
+        <nav class="nav-bar">
+            <a href="HOME.html" class="nav-btn">Home</a>
+            <a href="WBS.html" class="nav-btn">WBS</a>
+            <a href="AS.html" class="nav-btn">AS</a>
+            <a href="ADS.html" class="nav-btn">ADS</a>
+            <a href="GANTT.html" class="nav-btn">GANTT</a>
+            <a href="TEAM.html" class="nav-btn">TEAM</a>
+            <a href="BUDGET.html" class="nav-btn active" aria-current="page">Project Budget</a>
+            <a href="COMMUNICATION.html" class="nav-btn">Communication Plan</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="budget" class="content-section active">
+            <header class="section-header">
+                <h1>Project Budget</h1>
+                <p>Schedule Basis: 15-Week Project Timeline (W1–W15) &bull; Calculated from the Gantt schedule and required implementation resources.</p>
+            </header>
+
+            <!-- HUMAN RESOURCES -->
+            <div class="budget-block">
+                <h2>Human Resources</h2>
+                <p class="budget-description">Personnel costs aligned with the 15-week project schedule (4 weeks = 1 month; 22 working days/month).</p>
+                <div class="table-responsive budget-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Role / Position</th>
+                                <th>No. of Staff</th>
+                                <th>Monthly Rate (₱)</th>
+                                <th>Daily Rate (₱)</th>
+                                <th>Duration (Months)</th>
+                                <th>Total Cost (₱)</th>
+                                <th>Source of Rate</th>
+                            </tr>
+                        </thead>
+                        <tbody data-budget-category="human">
+                            <tr data-budget-activities="A1">
+                                <td>1</td>
+                                <td>Project Manager</td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="Project Manager quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="65823.00" class="budget-monthly-cost" aria-label="Project Manager monthly rate"></td>
+                                <td><input type="number" min="0" step="0.01" value="2991.95" class="budget-unit-cost" aria-label="Project Manager daily rate"></td>
+                                <td><input type="text" value="0.25 (W1)" class="budget-duration-label" aria-label="Project Manager duration"></td>
+                                <td class="budget-row-total">₱16,455.73</td>
+                                <td><input type="text" value="Indeed Philippines" aria-label="Project Manager price source"></td>
+                            </tr>
+                            <tr data-budget-activities="A2">
+                                <td>2</td>
+                                <td>UI/UX Designer</td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="UI/UX Designer quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="35559.00" class="budget-monthly-cost" aria-label="UI/UX Designer monthly rate"></td>
+                                <td><input type="number" min="0" step="0.01" value="1616.32" class="budget-unit-cost" aria-label="UI/UX Designer daily rate"></td>
+                                <td><input type="text" value="0.5 (W2–W3)" class="budget-duration-label" aria-label="UI/UX Designer duration"></td>
+                                <td class="budget-row-total">₱17,779.52</td>
+                                <td><input type="text" value="JobStreet Philippines" aria-label="UI/UX Designer price source"></td>
+                            </tr>
+                            <tr data-budget-activities="A3">
+                                <td>3</td>
+                                <td>System Analyst</td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="System Analyst quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="44571.00" class="budget-monthly-cost" aria-label="System Analyst monthly rate"></td>
+                                <td><input type="number" min="0" step="0.01" value="2026.00" class="budget-unit-cost" aria-label="System Analyst daily rate"></td>
+                                <td><input type="text" value="0.5 (W4–W5)" class="budget-duration-label" aria-label="System Analyst duration"></td>
+                                <td class="budget-row-total">₱22,286.00</td>
+                                <td><input type="text" value="PayMetrics / JobStreet" aria-label="System Analyst price source"></td>
+                            </tr>
+                            <tr data-budget-activities="A4">
+                                <td>4</td>
+                                <td>Front End</td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="Front End quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="51689.00" class="budget-monthly-cost" aria-label="Front End monthly rate"></td>
+                                <td><input type="number" min="0" step="0.01" value="2344.99" class="budget-unit-cost" aria-label="Front End daily rate"></td>
+                                <td><input type="text" value="1.5 (W6–W11)" class="budget-duration-label" aria-label="Front End duration"></td>
+                                <td class="budget-row-total">₱77,384.67</td>
+                                <td><input type="text" value="JobStreet Philippines" aria-label="Front End price source"></td>
+                            </tr>
+                            <tr data-budget-activities="A4,A5,A6,A7">
+                                <td>5</td>
+                                <td>Backend Developer</td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="Backend Developer quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="52766.00" class="budget-monthly-cost" aria-label="Backend Developer monthly rate"></td>
+                                <td><input type="number" min="0" step="0.01" value="2398.45" class="budget-unit-cost" aria-label="Backend Developer daily rate"></td>
+                                <td><input type="text" value="2 (W6–W15)" class="budget-duration-label" aria-label="Backend Developer duration"></td>
+                                <td class="budget-row-total">₱105,531.80</td>
+                                <td><input type="text" value="NodeFlair Philippines" aria-label="Backend Developer price source"></td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="budget-subtotal-row">
+                                <td colspan="6">Subtotal — Human Resources</td>
+                                <td class="budget-row-total">₱239,437.72</td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <details class="budget-gantt-reference">
+                    <summary>Gantt activity durations used for schedule alignment</summary>
+                    <div class="gantt-container">
+                        <div class="gantt-row header-row">
+                            <div class="gantt-task-name">Activity</div>
+                            <div class="gantt-timeline">
+                                <span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span><span>W7</span><span>W8</span><span>W9</span><span>W10</span><span>W11</span><span>W12</span><span>W13</span><span>W14</span><span>W15</span>
+                            </div>
+                        </div>
+                        <div class="gantt-row" data-gantt-activity="A1"><div class="gantt-task-name">A1: Project Planning</div><div class="gantt-timeline"><div class="bar" style="grid-column: 1 / span 1;"></div></div></div>
+                        <div class="gantt-row" data-gantt-activity="A2"><div class="gantt-task-name">A2: Requirements Analysis</div><div class="gantt-timeline"><div class="bar" style="grid-column: 2 / span 2;"></div></div></div>
+                        <div class="gantt-row" data-gantt-activity="A3"><div class="gantt-task-name">A3: System Design</div><div class="gantt-timeline"><div class="bar" style="grid-column: 4 / span 2;"></div></div></div>
+                        <div class="gantt-row" data-gantt-activity="A4"><div class="gantt-task-name">A4: System Development</div><div class="gantt-timeline"><div class="bar" style="grid-column: 6 / span 6;"></div></div></div>
+                        <div class="gantt-row" data-gantt-activity="A5"><div class="gantt-task-name">A5: System Integration</div><div class="gantt-timeline"><div class="bar" style="grid-column: 12 / span 2;"></div></div></div>
+                        <div class="gantt-row" data-gantt-activity="A6"><div class="gantt-task-name">A6: Testing &amp; QA</div><div class="gantt-timeline"><div class="bar" style="grid-column: 13 / span 3;"></div></div></div>
+                        <div class="gantt-row" data-gantt-activity="A7"><div class="gantt-task-name">A7: Deployment</div><div class="gantt-timeline"><div class="bar" style="grid-column: 15 / span 2;"></div></div></div>
+                    </div>
+                </details>
+            </div>
+
+            <!-- CONSUMABLES AND MATERIALS -->
+            <div class="budget-block">
+                <h2>Consumables and Materials</h2>
+                <p class="budget-description">Items consumed during system documentation, front-desk receipt printing, backups, and deployment setup.</p>
+                <div class="table-responsive budget-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Item Description</th>
+                                <th>Unit</th>
+                                <th>Quantity</th>
+                                <th>Unit Cost (₱)</th>
+                                <th>Total Cost (₱)</th>
+                                <th>Source of Price</th>
+                            </tr>
+                        </thead>
+                        <tbody data-budget-category="materials">
+                            <tr>
+                                <td>1</td>
+                                <td><input type="text" value="Bond paper (A4/Short, 70gsm - for reports & documentation)" aria-label="Material 1 description"></td>
+                                <td><input type="text" value="ream" aria-label="Material 1 unit"></td>
+                                <td><input type="number" min="0" step="1" value="2" class="budget-quantity" aria-label="Material 1 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="220.00" class="budget-unit-cost" aria-label="Material 1 unit cost"></td>
+                                <td class="budget-row-total">₱440.00</td>
+                                <td><input type="text" value="National Book Store / Shopee" aria-label="Material 1 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td><input type="text" value="Thermal POS receipt paper rolls (57mm/80mm parlor billing)" aria-label="Material 2 description"></td>
+                                <td><input type="text" value="roll" aria-label="Material 2 unit"></td>
+                                <td><input type="number" min="0" step="1" value="10" class="budget-quantity" aria-label="Material 2 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="35.00" class="budget-unit-cost" aria-label="Material 2 unit cost"></td>
+                                <td class="budget-row-total">₱350.00</td>
+                                <td><input type="text" value="Shopee / Lazada" aria-label="Material 2 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td><input type="text" value="Printer ink / toner refill (service menus, logs, & forms)" aria-label="Material 3 description"></td>
+                                <td><input type="text" value="bottle" aria-label="Material 3 unit"></td>
+                                <td><input type="number" min="0" step="1" value="2" class="budget-quantity" aria-label="Material 3 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="350.00" class="budget-unit-cost" aria-label="Material 3 unit cost"></td>
+                                <td class="budget-row-total">₱700.00</td>
+                                <td><input type="text" value="Shopee / Lazada" aria-label="Material 3 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td><input type="text" value="USB flash drive (32GB database backups & installers)" aria-label="Material 4 description"></td>
+                                <td><input type="text" value="piece" aria-label="Material 4 unit"></td>
+                                <td><input type="number" min="0" step="1" value="2" class="budget-quantity" aria-label="Material 4 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="350.00" class="budget-unit-cost" aria-label="Material 4 unit cost"></td>
+                                <td class="budget-row-total">₱700.00</td>
+                                <td><input type="text" value="Shopee / Octagon" aria-label="Material 4 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td><input type="text" value="Network / HDMI / charging cables (testing & setup)" aria-label="Material 5 description"></td>
+                                <td><input type="text" value="piece" aria-label="Material 5 unit"></td>
+                                <td><input type="number" min="0" step="1" value="3" class="budget-quantity" aria-label="Material 5 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="180.00" class="budget-unit-cost" aria-label="Material 5 unit cost"></td>
+                                <td class="budget-row-total">₱540.00</td>
+                                <td><input type="text" value="Shopee / Local IT Shop" aria-label="Material 5 price source"></td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="budget-subtotal-row">
+                                <td colspan="5">Subtotal — Consumables and Materials</td>
+                                <td class="budget-row-total">₱2,730.00</td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+
+            <!-- EQUIPMENT AND TOOLS -->
+            <div class="budget-block">
+                <h2>Equipment and Tools</h2>
+                <p class="budget-description">Durable hardware and devices used for developing, testing, and operating the Beauty Parlor Management System.</p>
+                <div class="table-responsive budget-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Equipment and Tools</th>
+                                <th>Description / Specification</th>
+                                <th>Quantity</th>
+                                <th>Unit Cost (₱)</th>
+                                <th>Total Cost (₱)</th>
+                                <th>Source of Price</th>
+                            </tr>
+                        </thead>
+                        <tbody data-budget-category="equipment">
+                            <tr>
+                                <td>1</td>
+                                <td><input type="text" value="Front-desk / Dev Laptop or PC" aria-label="Equipment 1 name"></td>
+                                <td><input type="text" value="8GB-16GB RAM, SSD, for development & salon counter POS" aria-label="Equipment 1 description"></td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="Equipment 1 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="28000.00" class="budget-unit-cost" aria-label="Equipment 1 unit cost"></td>
+                                <td class="budget-row-total">₱28,000.00</td>
+                                <td><input type="text" value="Lazada / PC Express" aria-label="Equipment 1 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td><input type="text" value="Thermal receipt printer" aria-label="Equipment 2 name"></td>
+                                <td><input type="text" value="58mm/80mm USB/Bluetooth POS printer for client receipts" aria-label="Equipment 2 description"></td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="Equipment 2 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="1450.00" class="budget-unit-cost" aria-label="Equipment 2 unit cost"></td>
+                                <td class="budget-row-total">₱1,450.00</td>
+                                <td><input type="text" value="Shopee / Lazada" aria-label="Equipment 2 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td><input type="text" value="Mobile testing device" aria-label="Equipment 3 name"></td>
+                                <td><input type="text" value="Smartphone (Android/iOS) for online booking & UI testing" aria-label="Equipment 3 description"></td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="Equipment 3 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="8500.00" class="budget-unit-cost" aria-label="Equipment 3 unit cost"></td>
+                                <td class="budget-row-total">₱8,500.00</td>
+                                <td><input type="text" value="Shopee / Local Gadget Store" aria-label="Equipment 3 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td><input type="text" value="Wi-Fi router" aria-label="Equipment 4 name"></td>
+                                <td><input type="text" value="Dual-band router for salon connectivity & local testing" aria-label="Equipment 4 description"></td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-quantity" aria-label="Equipment 4 quantity"></td>
+                                <td><input type="number" min="0" step="0.01" value="1200.00" class="budget-unit-cost" aria-label="Equipment 4 unit cost"></td>
+                                <td class="budget-row-total">₱1,200.00</td>
+                                <td><input type="text" value="Shopee / TP-Link Store" aria-label="Equipment 4 price source"></td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="budget-subtotal-row">
+                                <td colspan="5">Subtotal — Equipment and Tools</td>
+                                <td class="budget-row-total">₱39,150.00</td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+
+            <!-- UTILITIES AND SUBSCRIPTION -->
+            <div class="budget-block">
+                <h2>Utilities and Subscription</h2>
+                <p class="budget-description">Recurring connectivity, cloud hosting, and domain registration covering the 15-week (~4-month) project timeline.</p>
+                <div class="table-responsive budget-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Utility / Subscription</th>
+                                <th>Description</th>
+                                <th>Duration</th>
+                                <th>Period</th>
+                                <th>Cost per Period (₱)</th>
+                                <th>Total Cost (₱)</th>
+                                <th>Source</th>
+                            </tr>
+                        </thead>
+                        <tbody data-budget-category="utilities">
+                            <tr>
+                                <td>1</td>
+                                <td><input type="text" value="Internet connection" aria-label="Utility or subscription 1 name"></td>
+                                <td><input type="text" value="Broadband/data plan for development, deployment, & salon ops" aria-label="Utility or subscription 1 description"></td>
+                                <td><input type="number" min="0" step="1" value="4" class="budget-duration" aria-label="Utility or subscription 1 duration"></td>
+                                <td><input type="text" value="Months" aria-label="Utility or subscription 1 period"></td>
+                                <td><input type="number" min="0" step="0.01" value="1299.00" class="budget-unit-cost" aria-label="Utility or subscription 1 cost per period"></td>
+                                <td class="budget-row-total">₱5,196.00</td>
+                                <td><input type="text" value="PLDT / Globe / Smart" aria-label="Utility or subscription 1 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td><input type="text" value="Web & database hosting" aria-label="Utility or subscription 2 name"></td>
+                                <td><input type="text" value="Cloud hosting & managed database for the parlor web app" aria-label="Utility or subscription 2 description"></td>
+                                <td><input type="number" min="0" step="1" value="4" class="budget-duration" aria-label="Utility or subscription 2 duration"></td>
+                                <td><input type="text" value="Months" aria-label="Utility or subscription 2 period"></td>
+                                <td><input type="number" min="0" step="0.01" value="500.00" class="budget-unit-cost" aria-label="Utility or subscription 2 cost per period"></td>
+                                <td class="budget-row-total">₱2,000.00</td>
+                                <td><input type="text" value="Vercel / Supabase" aria-label="Utility or subscription 2 price source"></td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td><input type="text" value="Custom domain name" aria-label="Utility or subscription 3 name"></td>
+                                <td><input type="text" value="Salon web domain registration (1-year minimum term)" aria-label="Utility or subscription 3 description"></td>
+                                <td><input type="number" min="0" step="1" value="1" class="budget-duration" aria-label="Utility or subscription 3 duration"></td>
+                                <td><input type="text" value="Year" aria-label="Utility or subscription 3 period"></td>
+                                <td><input type="number" min="0" step="0.01" value="750.00" class="budget-unit-cost" aria-label="Utility or subscription 3 cost per period"></td>
+                                <td class="budget-row-total">₱750.00</td>
+                                <td><input type="text" value="Namecheap / Cloudflare" aria-label="Utility or subscription 3 price source"></td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="budget-subtotal-row">
+                                <td colspan="6">Subtotal — Utilities and Subscription</td>
+                                <td class="budget-row-total">₱7,946.00</td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TOTAL BUDGET -->
+            <div class="budget-block">
+                <h2>Total Budget</h2>
+                <div class="table-responsive">
+                    <table class="budget-summary-table">
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Total (₱)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Human Resources</td><td id="human-total">₱239,437.72</td></tr>
+                            <tr><td>Consumables and Materials</td><td id="materials-total">₱2,730.00</td></tr>
+                            <tr><td>Equipment and Tools</td><td id="equipment-total">₱39,150.00</td></tr>
+                            <tr><td>Utilities and Subscription</td><td id="utilities-total">₱7,946.00</td></tr>
+                            <tr class="budget-grand-total"><td>Total Project Budget</td><td id="grand-total">₱289,263.72</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
